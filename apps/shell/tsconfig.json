@@ -1,0 +1,22 @@
+{
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "../statics"
+    },
+    {
+      "path": "../pixels"
+    },
+    {
+      "path": "../transactions"
+    }
+  ],
+  "extends": "../../tsconfig.base.json"
+}

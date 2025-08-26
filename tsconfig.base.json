@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "customConditions": ["development"],
+    "paths": {
+      "pixels/Module": ["apps/pixels/src/remote-entry.ts"],
+      "pixels/PixelArt": ["apps/pixels/src/app/components/PixelArt/index.tsx"],
+      "pixels/SRC": ["apps/pixels/src/"],
+      "statics/Module": ["apps/statics/src/remote-entry.ts"],
+      "transactions/Module": ["apps/transactions/src/remote-entry.ts"]
+    },
+    "baseUrl": ".",
+    "rootDir": "."
+  }
+}

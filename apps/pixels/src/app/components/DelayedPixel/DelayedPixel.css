@@ -1,0 +1,17 @@
+@keyframes delay-pixel-color {
+  0% {
+    background-color: black;
+  }
+  50% {
+    background-color: white;
+  }
+}
+
+@keyframes delay-pixel-color-reverse {
+  0% {
+    background-color: white;
+  }
+  50% {
+    background-color: black;
+  }
+}

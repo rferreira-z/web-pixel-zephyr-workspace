@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/web-pixel-zephyr-workspace"
+    },
+    {
+      "path": "./apps/shell"
+    },
+    {
+      "path": "./apps/statics"
+    },
+    {
+      "path": "./apps/pixels"
+    },
+    {
+      "path": "./apps/transactions"
+    }
+  ]
+}
